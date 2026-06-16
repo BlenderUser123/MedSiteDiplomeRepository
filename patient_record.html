@@ -1,0 +1,68 @@
+<!doctype html>
+<html>
+	<head>
+		<meta charset = "utf-8">
+		<title> Запись на приём </title>
+		<link rel="stylesheet" href="style.css">
+	</head>
+	<body>
+	<h1> Запись на приём </h1>
+		<div class = "container">
+			<div class = "data">
+				<label> ФИО </label>
+				<input type="text" id = "name_full" required>
+			</div>
+			
+			<div class = "data">
+				<label> Телефон </label>
+				<input type="tel" id = "phone_number" required>
+			</div>
+			
+			<div class = "data">
+				<label> Дата </label>
+				<input type="date" id = "date" required>
+			</div>
+			
+			
+			<div class = "data_select">
+				<label> Время </label>
+				<select id = "time" required>
+					<option value = ""> Выберите время </option>
+					<option>08:00</option>
+					<option>09:00</option>
+					<option>10:00</option>
+					<option>11:00</option>
+					<option>12:00</option>
+					<option>13:00</option>
+					<option>14:00</option>
+					<option>15:00</option>
+					<option>16:00</option>
+				</select>
+			</div>
+			
+			<div class = "data_select">
+				<label> Врач </label>
+				<select id = "doctor" required>
+					<option value = ""> Выберите врача </option>
+					<option>Иванов И.И</option>
+					<option>Петров П.П</option>
+					<option>Сидоров С.С</option>
+				</select>
+			</div>
+			
+			<button> <p> Записаться </p> </button>
+			<button type = "button" onclick="selectaccount()"> Вернуться в личный кабинет </button>	
+
+		</div>
+		
+		<script>
+	
+		
+		function selectaccount(){									
+			window.location.href = 'patient_account.html';
+		}
+						
+			
+	</script>
+	</body>
+</html>

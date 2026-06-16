@@ -1,0 +1,62 @@
+<!doctype html>
+<html>
+	<head>
+		<meta charset = "utf-8">
+		<title> Личный кабинет </title>
+		<link rel="stylesheet" href="style.css">
+	</head>
+	<body>
+	<h1> Личный кабинет </h1>
+		<div class = "container-account">
+		
+			<div class = "container-medium">
+				<div class = "user_info">
+					<span class = "user_name"> Иванов Иван Иванович </span>
+				</div>
+				
+				<div class = "welcome">
+				<h3> Добро пожаловать! Рады видеть вас в личном кабинете! </h3>
+				</div>		
+			</div>
+			
+			<div class = "container-small">				
+				<div class = "select_info">
+					<p> Если вам нужно <span class = "select_option"> записаться к врачу </span> или <span class = "select_option"> посмотреть выписки </span> выберите нужную кнопку </p>
+				</div>	
+
+				<div class = "buttonclass" id = "button_doctor">
+					<button> Записаться к врачу </button>
+				</div>
+				
+				<div class = "buttonclass" id = "button_show">
+					<button> Посмотреть выписки </button>
+				</div>
+				
+			</div>
+			
+			
+			
+		</div>
+		
+		
+			
+	<script>
+		const buttondoctor = document.getElementById('button_doctor');
+		const buttonshow = document.getElementById('button_show');
+	
+		function selectdoctor(){
+									
+			window.location.href = 'patient_record.html';			
+		}
+		
+		function selectpatientshow(){
+									
+			window.location.href = 'patient_show.html';			
+		}
+		
+		buttondoctor.addEventListener('click', selectdoctor)
+		buttonshow.addEventListener('click', selectpatientshow)
+			
+	</script>		
+	</body>
+</html>

@@ -1,0 +1,59 @@
+<!doctype html>
+<html>
+	<head>
+		<meta charset = "utf-8">
+		<title> Мои выписки </title>
+		<link rel="stylesheet" href="style.css">
+	</head>
+	<body>
+	<h1> Мои выписки </h1>
+		<div class = "container-account">
+			<label> Все выписки </label>
+			<div class = "container-medium">
+			
+				<div class = "select_info">
+					<p> Если вам нужно подробнее ознакомиться с нужной <span class = "select_option"> выпиской </span> выберите нужную из списка ниже </p>
+				</div>
+				
+				<div class = "data_select">				
+				<select id = "select_patient_info" required>
+					<option value = ""> Выбрать выписку </option>
+					<option value = "patient_discharge.html"> Дата 1 / Врач 1 / Диагноз 1 </option>
+					<option value = "patient_discharge.html"> Дата 2 / Врач 2 / Диагноз 2 </option>
+					<option value = "patient_discharge.html"> Дата 3 / Врач 3 / Диагноз 3 </option>
+				</select>
+				</div>	
+				
+				
+			</div>
+			
+			<button type = "button" onclick="selectinfo()"> Показать выписку </button>
+			<button type = "button" onclick="selectaccount()"> Вернуться в личный кабинет </button>						
+			
+		</div>
+		
+		
+			
+	<script>
+	
+		function selectinfo(){
+									
+			var select = document.getElementById("select_patient_info");
+			var link = select.value;
+			if (link) {
+				window.location.href = link;
+			}
+			else
+			{
+				alert("Пожалуйста, выберите вариант!");
+			}
+		}
+		
+		function selectaccount(){									
+			window.location.href = 'patient_account.html';
+		}
+						
+			
+	</script>		
+	</body>
+</html>

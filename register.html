@@ -1,0 +1,77 @@
+<!doctype html>
+<html>
+	<head>
+		<meta charset = "utf-8">
+		<title> Регистрация </title>
+		<style>
+			body{
+				background-image: url('MedicalCenter.jpg');
+				background-repeat: no-repeat;
+				background-size: cover;
+			}
+			h1{
+				text-align: center;
+				background-color: #117777;
+				padding: 30px;
+				border: 5px solid cyan;
+				color: #ffffff;
+				text-shadow: 
+				0 0 2px cyan,
+				0 0 2px cyan,
+				0 0 2px cyan,
+				0 0 2px cyan;
+			}
+			button{
+				padding: 10px;
+				margin: auto;
+				text-align: center;
+				width: 300px;
+				border: 2px solid black;
+				border-radius: 8px;
+				font-weight: bold;
+				background: linear-gradient(cyan, #559977);
+			}
+			button:hover{
+				padding: 20px;
+				width: 360px;
+				transition: all 0.3s ease;
+				color: white;				
+			}
+			
+			button:hover a{
+				color: white;
+			}
+			
+			a {
+				color: black;
+				text-decoration: none;
+			}
+			
+			.container{
+				border: 5px solid cyan;
+				padding: 20px;
+				text-align: center;
+				display: flex;
+				flex-direction: column;
+				background-color: #33aa88;
+				height: 200px;
+			}
+			.buttonclass{
+				
+				margin-bottom: 20px;
+			}
+			
+		</style>
+	</head>
+	<body>
+	<h1> Регистрация </h1>
+		<div class = "container">
+			<div class = "buttonclass">
+				<button> <a href="patient_register.html"> Я пациент </a> </button>
+			</div>
+			<div class = "buttonclass">
+				<button> Я доктор </button>
+			</div>
+		</div>
+	</body>
+</html>
