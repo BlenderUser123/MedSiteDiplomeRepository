@@ -63,8 +63,18 @@ with app.app_context():
             db.session.add(d)
         db.session.commit()
     
-    # Добавляем тестовые выписки
-    if Discharge.query.count() == 0:
+    # Добавляем тестового пользователя, если нет
+    if User.query.count() == 0:
+        test_user = User(
+            username='test',
+            password='test123',
+            full_name='Тестовый Пользователь',
+            phone='+7 999 123-45-67'
+        )
+        db.session.add(test_user)
+        db.session.commit()
+        
+        # Добавляем тестовые выписки
         discharges = [
             Discharge(
                 user_id=1,
@@ -101,14 +111,13 @@ def patient_register():
         full_name = request.form.get('full_name')
         phone = request.form.get('phone')
         
-        # Проверка на существующего пользователя
         existing_user = User.query.filter_by(username=username).first()
         if existing_user:
             return jsonify({'success': False, 'message': 'Пользователь уже существует'}), 400
         
         new_user = User(
             username=username,
-            password=password,  # В реальном проекте пароль нужно хешировать!
+            password=password,
             full_name=full_name,
             phone=phone
         )
